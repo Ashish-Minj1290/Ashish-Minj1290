@@ -6,6 +6,19 @@
 
 I build practical AI products, RAG systems, multi-agent workflows, and modern web applications with a focus on usability, clarity, and real-world impact.
 
+<p>
+  <img alt="AI Engineer" src="https://img.shields.io/badge/AI%20Engineer-0F172A?style=for-the-badge&logo=openai&logoColor=white">
+  <img alt="Data Science" src="https://img.shields.io/badge/Data%20Science-2563EB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Full Stack Developer" src="https://img.shields.io/badge/Full--Stack%20Developer-111827?style=for-the-badge&logo=nextdotjs&logoColor=white">
+</p>
+
+<p>
+  <img alt="Profile public" src="https://img.shields.io/badge/Profile-Public-16A34A?style=flat-square">
+  <img alt="Open to collaboration" src="https://img.shields.io/badge/Open%20to-Collaboration-7C3AED?style=flat-square">
+  <img alt="Focus RAG Agents" src="https://img.shields.io/badge/Focus-RAG%20%26%20Agents-F97316?style=flat-square">
+  <img alt="Public repositories" src="https://img.shields.io/badge/Public%20Repos-15-0EA5E9?style=flat-square">
+</p>
+
 [Explore Projects](#project-lab) · [GitHub Activity](#github-activity) · [Tech Stack](#toolkit) · [Connect](#connect)
 
 </div>
@@ -53,6 +66,13 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 
 <br>
 
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square">
+  <img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Available-16A34A?style=flat-square">
+</p>
+
 | Item | Details |
 |---|---|
 | What it does | Uses multiple agents to search, read, write, and critique research-style answers. |
@@ -66,6 +86,14 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 <summary><strong>Legal Advisor RAG</strong> — document-aware legal assistant prototype</summary>
 
 <br>
+
+<p>
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-System-7C3AED?style=flat-square">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-111827?style=flat-square">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="PDF Processing" src="https://img.shields.io/badge/PDF%20Processing-DC2626?style=flat-square">
+  <img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Available-16A34A?style=flat-square">
+</p>
 
 | Item | Details |
 |---|---|
@@ -81,6 +109,13 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 
 <br>
 
+<p>
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Deployment" src="https://img.shields.io/badge/Deployment-Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+</p>
+
 | Item | Details |
 |---|---|
 | What it does | Web app project focused on user interface, authentication flow, and product-style development. |
@@ -94,6 +129,12 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 <summary><strong>Accountable India Civic Pulse</strong> — civic-tech style AI workflow</summary>
 
 <br>
+
+<p>
+  <img alt="Civic Tech" src="https://img.shields.io/badge/Civic%20Tech-Public%20Interest-059669?style=flat-square">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+</p>
 
 | Item | Details |
 |---|---|
@@ -109,6 +150,12 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 
 <br>
 
+<p>
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-Practice-2563EB?style=flat-square">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Data Workflows" src="https://img.shields.io/badge/Data-Workflows-0F766E?style=flat-square">
+</p>
+
 | Item | Details |
 |---|---|
 | What it does | Contains machine learning experiments and practice work. |
@@ -121,6 +168,17 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 ---
 
 ## Toolkit
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
 | Domain | Tools and technologies |
 |---|---|
@@ -136,6 +194,12 @@ I am an Engineering and Computational Mechanics student who enjoys building soft
 
 ## Current focus
 
+<p>
+  <img alt="Currently learning" src="https://img.shields.io/badge/Currently%20Learning-Production%20AI%20Apps-7C3AED?style=flat-square">
+  <img alt="Building" src="https://img.shields.io/badge/Building-RAG%20%26%20Agent%20Systems-F97316?style=flat-square">
+  <img alt="Improving" src="https://img.shields.io/badge/Improving-Documentation-0EA5E9?style=flat-square">
+</p>
+
 ```text
 AI Applications        ████████████████████  active
 RAG & Agent Systems    ██████████████████░░  active
@@ -147,6 +211,7 @@ Documentation          ██████████████░░░░░
 - [x] Build public AI project demos
 - [x] Create a professional GitHub profile README
 - [x] Keep activity links reliable and visible
+- [x] Add suitable professional badges
 - [ ] Improve README files inside key repositories
 - [ ] Add clearer setup instructions and screenshots to top projects
 - [ ] Add a portfolio / LinkedIn link when ready
@@ -155,7 +220,12 @@ Documentation          ██████████████░░░░░
 
 ## GitHub activity
 
-This activity section is built with GitHub-native links, so it stays clickable and visible without relying on third-party stat images.
+<p>
+  <img alt="Activity links" src="https://img.shields.io/badge/Activity-GitHub%20Native-111827?style=flat-square&logo=github&logoColor=white">
+  <img alt="No broken stat cards" src="https://img.shields.io/badge/Stats%20Cards-Removed%20for%20Reliability-16A34A?style=flat-square">
+</p>
+
+This activity section is built with GitHub-native links, so it stays clickable and visible without relying on heavy third-party stat cards.
 
 | Activity area | Working link |
 |---|---|
@@ -175,7 +245,7 @@ This activity section is built with GitHub-native links, so it stays clickable a
 Public repositories    15
 Profile repository     Active
 Main direction         AI apps · RAG · agents · data science · full-stack web
-README design          Interactive, image-free, GitHub-rendered Markdown
+README design          Interactive, badge-enhanced, GitHub-rendered Markdown
 Visibility             Public
 ```
 
