@@ -1,284 +1,211 @@
 <div align="center">
 
+<img src="assets/mark.svg" alt="Bioluminescent leaf logo" width="64" />
+
 # Ashish Minj
 
-### AI Engineer · Data Science Learner · Full-Stack Developer
+### AI & ML Developer · B.Tech, MNNIT Allahabad
 
-I build practical AI products, RAG systems, multi-agent workflows, and modern web applications with a focus on usability, clarity, and real-world impact.
+**I build AI systems you can trust, audit and explain.**
+
+RAG pipelines · multi-agent systems · graph neural networks · validated, explainable ML
 
 <p>
-  <img alt="AI Engineer" src="https://img.shields.io/badge/AI%20Engineer-0F172A?style=for-the-badge&logo=openai&logoColor=white">
-  <img alt="Data Science" src="https://img.shields.io/badge/Data%20Science-2563EB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Full Stack Developer" src="https://img.shields.io/badge/Full--Stack%20Developer-111827?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <a href="https://portfolio-chi-pied-0dfgr4u8md.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20the%20garden-5ce1e6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0f1a"></a>
+  <a href="https://www.linkedin.com/in/ashish-minj-b1538b297/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:aasishtoppo1290@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 <p>
-  <img alt="Profile public" src="https://img.shields.io/badge/Profile-Public-16A34A?style=flat-square">
-  <img alt="Open to collaboration" src="https://img.shields.io/badge/Open%20to-Collaboration-7C3AED?style=flat-square">
-  <img alt="Focus RAG Agents" src="https://img.shields.io/badge/Focus-RAG%20%26%20Agents-F97316?style=flat-square">
-  <img alt="Public repositories" src="https://img.shields.io/badge/Public%20Repos-15-0EA5E9?style=flat-square">
+  <img alt="Open to opportunities" src="https://img.shields.io/badge/Open%20to-AI%2FML%20%26%20analytics%20roles-9a7cff?style=flat-square&labelColor=121a29">
+  <img alt="Focus" src="https://img.shields.io/badge/Focus-Agentic%20AI%20%26%20model%20validation-ffc46b?style=flat-square&labelColor=121a29">
+  <img alt="Live projects" src="https://img.shields.io/badge/Live%20projects-5-5ce1e6?style=flat-square&labelColor=121a29">
 </p>
 
-[Explore Projects](#project-lab) · [GitHub Activity](#github-activity) · [Tech Stack](#toolkit) · [Connect](#connect)
+[Portfolio](#-my-portfolio) · [Featured projects](#-featured-projects) · [Toolkit](#-toolkit) · [How I build](#-how-i-build) · [Connect](#-connect)
 
 </div>
 
 ---
 
-## Quick intro
+## 🌿 My portfolio
 
-```text
-Role        AI + Data + Full-Stack Builder
-Focus       LLM apps, RAG, agents, document intelligence, web products
-Approach    Learn deeply → Build practically → Document clearly → Improve continuously
-Status      Open to collaboration, internships, and project opportunities
-```
+A 20-second tour of my portfolio, built as a bioluminescent night garden. Unmute for the soundtrack.
 
-I am an Engineering and Computational Mechanics student who enjoys building software at the intersection of AI, data, and engineering problem-solving. My work is project-driven: I learn by building systems that people can try, understand, and improve.
-
----
-
-## Choose your path
-
-| If you are a... | Start here |
-|---|---|
-| Recruiter | [Professional summary](#professional-snapshot) and [Featured projects](#project-lab) |
-| Developer | [Tech stack](#toolkit), [repositories](#github-activity), and project links |
-| Collaborator | [What I am building](#current-focus) and [Connect](#connect) |
-| First-time visitor | Open the expandable project cards below |
-
----
-
-## Professional snapshot
-
-- Building AI applications with LLMs, retrieval pipelines, and agentic workflows.
-- Exploring data science, machine learning, and production-style web app development.
-- Comfortable working across Python, JavaScript/TypeScript, Streamlit, React, Next.js, and GitHub workflows.
-- Interested in projects involving AI assistants, document reasoning, automation, data products, and engineering-focused tools.
-- I care about clean documentation because a good project should be easy to run, evaluate, and understand.
-
----
-
-## Project lab
-
-<details open>
-<summary><strong>ORAEON Multi-Agent System</strong> — research assistant with multiple AI agents</summary>
-
-<br>
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square">
-  <img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Available-16A34A?style=flat-square">
-</p>
-
-| Item | Details |
-|---|---|
-| What it does | Uses multiple agents to search, read, write, and critique research-style answers. |
-| Why it matters | Shows practical understanding of agentic workflow design, information gathering, and answer refinement. |
-| Tech focus | Python, Streamlit, LangChain, multi-agent orchestration |
-| Links | [Repository](https://github.com/Ashish-Minj1290/Multiagent_system) · [Live Demo](https://multiagentsystem-ippyvdh9y9vbur8zkquxbu.streamlit.app/) |
-
-</details>
-
-<details>
-<summary><strong>Legal Advisor RAG</strong> — document-aware legal assistant prototype</summary>
-
-<br>
-
-<p>
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-System-7C3AED?style=flat-square">
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-111827?style=flat-square">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
-  <img alt="PDF Processing" src="https://img.shields.io/badge/PDF%20Processing-DC2626?style=flat-square">
-  <img alt="Live demo" src="https://img.shields.io/badge/Live%20Demo-Available-16A34A?style=flat-square">
-</p>
-
-| Item | Details |
-|---|---|
-| What it does | Retrieves useful context from documents and search sources, then generates structured legal-assistance responses. |
-| Why it matters | Demonstrates RAG, OCR/document processing, workflow design, and LLM reasoning around complex text. |
-| Tech focus | LangGraph, Gemini, RAG, OCR, PDF processing, web search |
-| Links | [Repository](https://github.com/Ashish-Minj1290/LBQ) · [Live Demo](https://jkemrwpqirlv9dapxzqgjx.streamlit.app/) |
-
-</details>
-
-<details>
-<summary><strong>PrepRise</strong> — modern full-stack web application practice</summary>
-
-<br>
-
-<p>
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Deployment" src="https://img.shields.io/badge/Deployment-Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
-</p>
-
-| Item | Details |
-|---|---|
-| What it does | Web app project focused on user interface, authentication flow, and product-style development. |
-| Why it matters | Shows frontend structure, deployment practice, and modern web app learning. |
-| Tech focus | Next.js, React, TypeScript |
-| Links | [Repository](https://github.com/Ashish-Minj1290/prep-rise) · [Live App](https://prep-rise.vercel.app/sign-in) |
-
-</details>
-
-<details>
-<summary><strong>Accountable India Civic Pulse</strong> — civic-tech style AI workflow</summary>
-
-<br>
-
-<p>
-  <img alt="Civic Tech" src="https://img.shields.io/badge/Civic%20Tech-Public%20Interest-059669?style=flat-square">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-</p>
-
-| Item | Details |
-|---|---|
-| What it does | Explores public accountability and AI-assisted civic information workflows. |
-| Why it matters | Connects AI product thinking with public-interest problem solving. |
-| Tech focus | Gemini, Node.js, web app development |
-| Links | [Repository](https://github.com/Ashish-Minj1290/Accountable-India-civic-Pulse-) |
-
-</details>
-
-<details>
-<summary><strong>Machine Learning Practice</strong> — learning-by-building ML repository</summary>
-
-<br>
-
-<p>
-  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-Practice-2563EB?style=flat-square">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Data Workflows" src="https://img.shields.io/badge/Data-Workflows-0F766E?style=flat-square">
-</p>
-
-| Item | Details |
-|---|---|
-| What it does | Contains machine learning experiments and practice work. |
-| Why it matters | Tracks growth in ML fundamentals, experimentation, and data workflows. |
-| Tech focus | Python, ML basics, data science practice |
-| Links | [Repository](https://github.com/Ashish-Minj1290/machineLearning) |
-
-</details>
-
----
-
-## Toolkit
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</p>
-
-| Domain | Tools and technologies |
-|---|---|
-| Languages | Python, JavaScript, TypeScript |
-| AI engineering | LLM applications, RAG, multi-agent systems, prompt engineering |
-| ML / Data | Pandas, NumPy, scikit-learn, preprocessing, experimentation |
-| Frontend | React, Next.js, Streamlit |
-| Backend / APIs | Node.js, REST APIs, integrations |
-| Workflow | Git, GitHub, documentation, deployment debugging |
-| Engineering thinking | Computational mechanics, numerical thinking, simulation mindset |
-
----
-
-## Current focus
-
-<p>
-  <img alt="Currently learning" src="https://img.shields.io/badge/Currently%20Learning-Production%20AI%20Apps-7C3AED?style=flat-square">
-  <img alt="Building" src="https://img.shields.io/badge/Building-RAG%20%26%20Agent%20Systems-F97316?style=flat-square">
-  <img alt="Improving" src="https://img.shields.io/badge/Improving-Documentation-0EA5E9?style=flat-square">
-</p>
-
-```text
-AI Applications        ████████████████████  active
-RAG & Agent Systems    ██████████████████░░  active
-Data Science           ████████████████░░░░  learning + projects
-Full-Stack Web Apps    ███████████████░░░░░  building
-Documentation          ██████████████░░░░░░  improving
-```
-
-- [x] Build public AI project demos
-- [x] Create a professional GitHub profile README
-- [x] Keep activity links reliable and visible
-- [x] Add suitable professional badges
-- [ ] Improve README files inside key repositories
-- [ ] Add clearer setup instructions and screenshots to top projects
-- [ ] Add a portfolio / LinkedIn link when ready
-
----
-
-## GitHub activity
-
-<p>
-  <img alt="Activity links" src="https://img.shields.io/badge/Activity-GitHub%20Native-111827?style=flat-square&logo=github&logoColor=white">
-  <img alt="No broken stat cards" src="https://img.shields.io/badge/Stats%20Cards-Removed%20for%20Reliability-16A34A?style=flat-square">
-</p>
-
-This activity section is built with GitHub-native links, so it stays clickable and visible without relying on heavy third-party stat cards.
-
-| Activity area | Working link |
-|---|---|
-| Contribution graph | [Open contribution overview](https://github.com/Ashish-Minj1290?tab=overview) |
-| Public repositories | [Browse all public repositories](https://github.com/Ashish-Minj1290?tab=repositories) |
-| Recently updated work | [Sort repositories by latest update](https://github.com/Ashish-Minj1290?tab=repositories&sort=updated) |
-| Pull requests | [View public pull requests](https://github.com/pulls?q=is%3Apr+author%3AAshish-Minj1290) |
-| Issues | [View public issues](https://github.com/issues?q=is%3Aissue+author%3AAshish-Minj1290) |
-| Starred repositories | [View starred repositories](https://github.com/Ashish-Minj1290?tab=stars) |
-
-<details>
-<summary><strong>Public profile snapshot</strong></summary>
-
-<br>
-
-```text
-Public repositories    15
-Profile repository     Active
-Main direction         AI apps · RAG · agents · data science · full-stack web
-README design          Interactive, badge-enhanced, GitHub-rendered Markdown
-Visibility             Public
-```
-
-</details>
-
----
-
-## How I like to build
-
-```mermaid
-flowchart TD
-    A[Understand the problem] --> B[Design a simple workflow]
-    B --> C[Build a working prototype]
-    C --> D[Test with real use cases]
-    D --> E[Document and improve]
-```
-
----
-
-## Connect
-
-| Platform | Link |
-|---|---|
-| GitHub | [@Ashish-Minj1290](https://github.com/Ashish-Minj1290) |
-| Public repositories | [View projects](https://github.com/Ashish-Minj1290?tab=repositories) |
-| Portfolio / LinkedIn | Coming soon |
-
----
+https://github.com/user-attachments/assets/650304bf-2033-4e94-beee-b96611591d44
 
 <div align="center">
 
-### Thanks for visiting.
+**[🌐 Visit the live site](https://portfolio-chi-pied-0dfgr4u8md.vercel.app)** · [Source code](https://github.com/Ashish-Minj1290/portfolio) · [Download the video (MP4)](assets/portfolio-tour.mp4)
 
-I am building, learning, and improving one project at a time.
+</div>
+
+---
+
+## 👋 About me
+
+I'm a B.Tech student in **Engineering and Computational Mechanics** at **MNNIT Allahabad** (2023–2027). The degree is quantitative by nature, and I point that toward machine learning and applied AI.
+
+I care about the gap between a model that works and a model you can **defend**: validation, explainability, and communicating results clearly to the people who rely on them. Every project I build ships as a live app, so anyone can try it, not just read about it.
+
+```text
+Role         AI & ML Developer
+Focus        Agentic AI · RAG · graph ML · model validation
+Approach     Understand → prototype → validate → explain → ship
+Looking for  Internships and roles in AI/ML, model risk and analytics
+```
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 TrustChain AI
+**A loan decision engine that audits its own decisions.**
+
+Decides APPROVE / REJECT / REFER with a tamper-evident receipt for every decision: evidence, reasoning, uncertainty, conflicts and outcome. Detects conflicting sources, calibrates its confidence, seals each trace in a SHA-256 hash-chained ledger and learns which sources to trust from real outcomes.
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+
+[**Live demo**](https://trust-chain-ai-black.vercel.app) · [Code](https://github.com/Ashish-Minj1290/TrustChainAI)
+
+</td>
+<td width="50%" valign="top">
+
+### 🕸️ SupplyGraph Intelligence
+**One supplier fails. Who runs out next, and when?**
+
+Models a 520-company, five-tier supply chain as a weekly heterogeneous graph. A temporal Heterogeneous Graph Transformer with a GRU forecasts supplier disruptions 1–3 weeks ahead, with leakage-proof evaluation and a scenario simulator for mitigation.
+
+<img alt="PyTorch Geometric" src="https://img.shields.io/badge/PyTorch%20Geometric-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="NetworkX" src="https://img.shields.io/badge/NetworkX-2C5BB4?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+
+[**Live demo**](https://supply-chain-graph-plum.vercel.app) · [Code](https://github.com/Ashish-Minj1290/supplyChainGraph)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ Legal Advisor RAG
+**Evidence-grounded answers across large legal PDF collections.**
+
+Reads scanned PDFs with Tesseract OCR, retrieves with TF-IDF and reasons through a LangGraph state machine, with Tavily web search as a second layer of evidence. Built for regulatory and compliance-style document review.
+
+<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+
+[**Live demo**](https://jkemrwpqirlv9dapxzqgjx.streamlit.app/) · [Code](https://github.com/Ashish-Minj1290/LBQ)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 ORAEON
+**A multi-agent system that researches, writes and critiques its own briefs.**
+
+Four cooperating agents (Search, Reader, Writer and Critic) gather, validate and synthesise structured research briefs, then check their own work through an automated quality-review pipeline.
+
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+
+[**Live demo**](https://multiagentsystem-ippyvdh9y9vbur8zkquxbu.streamlit.app/) · [Code](https://github.com/Ashish-Minj1290/Multiagent_system)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ❤️ Heart Stroke Prediction
+**A validated risk model with a UI anyone can read.**
+
+End-to-end logistic regression for stroke-risk classification: feature engineering, scaling, cross-validation and evaluation, served through an interactive decision-support interface.
+
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+
+[**Live demo**](https://ashish-minj1290-ml-project2025a1-app-bsjm38.streamlit.app/) · [Code](https://github.com/Ashish-Minj1290/ml-project2025A1)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌌 This portfolio
+**A personal site built as a bioluminescent night garden.**
+
+Hand-built SVG flora, a canvas particle system, filterable case studies, a print-ready résumé and a contact form that lands in my inbox. Every animation has a reduced-motion fallback.
+
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"> <img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white">
+
+[**Live site**](https://portfolio-chi-pied-0dfgr4u8md.vercel.app) · [Code](https://github.com/Ashish-Minj1290/portfolio)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>More projects</strong></summary>
+
+<br>
+
+| Project | What it is | Links |
+|---|---|---|
+| **PrepRise** | Full-stack interview practice app with a real-time AI voice agent | [Live](https://prep-rise.vercel.app/sign-in) · [Code](https://github.com/Ashish-Minj1290/prep-rise) |
+| **Accountable India Civic Pulse** | AI-driven, real-time government accountability tracker | [Code](https://github.com/Ashish-Minj1290/Accountable-India-civic-Pulse-) |
+| **Machine Learning Practice** | Experiments and notebooks from learning ML by building | [Code](https://github.com/Ashish-Minj1290/machineLearning) |
+
+</details>
+
+---
+
+## 🧰 Toolkit
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
+
+| Area | Tools and techniques |
+|---|---|
+| **AI engineering** | LLM apps, RAG, LangChain, LangGraph, multi-agent systems, Gemini, Tavily |
+| **Machine learning** | scikit-learn, PyTorch, PyTorch Geometric (GNNs), XGBoost, cross-validation, calibration |
+| **Data** | Pandas, NumPy, NetworkX, SQL, OCR (Tesseract) |
+| **Backend** | FastAPI, Node.js, SQLite, REST APIs, Docker |
+| **Frontend** | React, Next.js, TypeScript, Vite, Framer Motion, Streamlit |
+| **Shipping** | Git, GitHub, Vercel, Render, documentation |
+
+---
+
+## 🧭 How I build
+
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Prototype a simple workflow]
+    B --> C[Validate against real cases]
+    C --> D[Explain the results]
+    D --> E[Ship a live demo]
+    E -->|feedback| A
+```
+
+---
+
+## 📬 Connect
+
+| | |
+|---|---|
+| 🌐 **Portfolio** | [portfolio-chi-pied-0dfgr4u8md.vercel.app](https://portfolio-chi-pied-0dfgr4u8md.vercel.app) |
+| 💼 **LinkedIn** | [Ashish Minj](https://www.linkedin.com/in/ashish-minj-b1538b297/) |
+| ✉️ **Email** | [aasishtoppo1290@gmail.com](mailto:aasishtoppo1290@gmail.com) |
+| 🐙 **GitHub** | [@Ashish-Minj1290](https://github.com/Ashish-Minj1290) |
+
+<div align="center">
+<br>
+
+<sub>Building, validating and explaining, one project at a time.</sub>
 
 </div>
